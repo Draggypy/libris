@@ -66,25 +66,20 @@ Libris incluye una bienvenida interactiva al abrirla por primera vez. Si querés
 | **Home** | Tocá el círculo a la derecha de cada hábito para marcarlo como completado hoy. Mantené presionado un hábito si querés eliminarlo definitivamente, o usá los íconos para **editar** o **archivar**. |
 | **Add (+)** | Creá un hábito nuevo eligiendo nombre, ícono y los días de la semana en los que te toca cumplirlo. |
 | **Insights** | Deslizá horizontalmente en la tarjeta de métricas para alternar entre la **billetera del mes** y los **gráficos de tendencia**. Tocá **Ver Calendario** para revisar cualquier mes y **Diagnóstico Contextual** para abrir el reporte de **Liri**. |
-| **Settings** | Activá tu recordatorio diario, **exportá/importá backups `.json`**, restaurá hábitos archivados o gestioná tu licencia **Libris Pro**. |
+| **Settings** | Activá tu recordatorio diario, **exportá/importá backups `.json`** o restaurá hábitos archivados. |
 
 ---
 
-## Gratis vs. Libris Pro *(Próximamente)*
+## 100% Gratis, sin cuentas y sin anuncios
 
-| Función | Libris Gratis | Libris Pro |
-|---|:---:|:---:|
-| Hábitos diarios y programación por días | ✅ | ✅ |
-| Modo oscuro y claro monocromático | ✅ | ✅ |
-| Mini calendario semanal + Calendario mensual | ✅ | ✅ |
-| Recordatorios locales + Exportar / Importar `.json` | ✅ | ✅ |
-| Rendimiento del mes actual | ✅ | ✅ |
-| **Métricas avanzadas y tendencias (`4S`, `8S`, `6M`, `12M`, `2A`)** | — | ✅ |
-| **Diagnóstico completo de Liri (IA Local / Offline)** | — | ✅ |
-| **Contextos avanzados y futuras funciones Pro** | — | ✅ |
+Todas las herramientas de **Libris Habits** están desbloqueadas y disponibles de forma **completamente gratuita**:
 
-> **Planes previstos:** **$3.99 USD / mes** · **$39.99 USD / año** *(ahorrás 2 meses)*.  
-> Activación mediante clave de licencia directa en la app, sin crear cuentas ni perder tu privacidad local-first.
+- Hábitos diarios y programación flexible por días de la semana.
+- Modo oscuro y modo claro monocromático.
+- Mini calendario semanal y calendario mensual navegable.
+- Métricas por hábito (billetera mensual) y series temporales (`4S`, `8S`, `6M`, `12M`, `2A`).
+- Diagnóstico contextual completo de **Liri (IA Local / Offline)**.
+- Condecoraciones, recordatorios locales y backups `.json`.
 
 ---
 
