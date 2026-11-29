@@ -5,42 +5,59 @@
 # Libris Habits
 
 **Tu disciplina diaria, medida con precisión.**  
-*Hábitos · Métricas · IA Offline (Liri) · 100% Local-First*
+*100% Gratis · Monocromo · Widgets · Memento Mori · IA Offline (Liri)*
 
-[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.2.0)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.2.0-preview.apk)
+[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.3.0)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.0.apk)
 [![Ver Releases](https://img.shields.io/badge/GitHub-Ver%20Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
 [![Privacidad](https://img.shields.io/badge/Privacidad-100%25%20Offline-303030?style=for-the-badge)](#privacidad-y-arquitectura-local-first)
 
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/marketing-3d-hero.png" alt="Libris Habits — Vista 3D de Home, Memento Mori e Insights" width="100%" />
 </div>
 
 ---
 
 ## ¿Qué es Libris Habits?
 
-**Libris Habits** es una aplicación minimalista y monocromática para Android diseñada para construir y medir tu constancia diaria sin ruido visual, sin cuentas obligatorias y sin depender de la nube.
+**Libris Habits** es una aplicación minimalista y monocromática para Android diseñada para construir y medir tu constancia diaria sin ruido visual, sin anuncios, sin cuentas obligatorias y sin depender de la nube.
 
-Tus datos viven en tu dispositivo. Vos tenés el control total.
-
-### Vista previa
-
-<div align="center">
-  <img src="./assets/captura-inicio.png" alt="Pantalla de Inicio — Hábitos Diarios" width="23%" />
-  <img src="./assets/captura-metricas.png" alt="Métricas de Rendimiento — Billetera" width="23%" />
-  <img src="./assets/captura-lineas-6m.png" alt="Tendencias Históricas — 4S a 2A" width="23%" />
-  <img src="./assets/captura-liri.png" alt="Diagnóstico Contextual de Liri" width="23%" />
-</div>
+Tus datos viven en tu dispositivo. Todas las herramientas están desbloqueadas y son **100% gratuitas**.
 
 ---
 
-## Características principales
+## Novedades destacadas
 
-- **Diseño Monocromático sin distracciones:** Modo oscuro y modo claro pensados para enfocarte en ejecutar, no en jugar con colores.
-- **Seguimiento diario inteligente:** Creá hábitos diarios o elegí días específicos de la semana (lunes a domingo), editalos o archivalos cuando quieras sin perder historial.
-- **Calendario mensual navegable:** Visualizá tu constancia día por día y tocá cualquier fecha para revisar el detalle exacto de lo que completaste.
-- **Métricas de rendimiento (Billetera + Series temporales):** Porcentaje mensual real por hábito, comparación contra el mes anterior y gráficos de tendencia (`4S`, `8S`, `6M`, `12M`, `2A`).
-- **Liri (IA Local / Offline):** Diagnóstico contextual por hábito y general que corre 100% en tu dispositivo, sin enviar tus datos a ningún servidor externo.
-- **Condecoraciones:** Reconocimientos automáticos por rachas y hitos de constancia.
-- **Recordatorios locales y backups `.json`:** Exportá e importá tu historial completo cuando cambies de teléfono.
+### Compartí tu progreso: Memento Mori & Wrapped (1080×1920)
+<div align="center">
+  <img src="./assets/marketing-3d-social.png" alt="Libris Social — Memento Mori y Wrapped Mensual" width="100%" />
+</div>
+
+- **Memento Mori (Año en puntos):** visualizá y compartí los 365 días de tu año en una grilla minimalista de luminancia, con tus días perfectos y mejor racha.
+- **Wrapped del Mes:** resumen editorial con tu porcentaje global, top de hábitos y veredicto de Liri.
+- **Calendario Social por hábito:** exportá el mes completo o filtrá un solo hábito en modo oscuro o claro, listo para **Instagram Stories y WhatsApp** con un toque.
+
+### Widget nativo en tu pantalla de inicio + Recordatorios por hábito
+<div align="center">
+  <img src="./assets/marketing-3d-widget.png" alt="Widget Nativo Android de Libris Habits y nuevo logo" width="100%" />
+</div>
+
+- **Widget monocromático 4×2 interactivo:** mirá tu progreso del día y marcá hábitos directamente desde la pantalla de inicio de Android sin abrir la app.
+- **Recordatorio individual por hábito:** asigná una hora puntual a cada hábito (respetando automáticamente sus días activos).
+
+---
+
+## Galería de pantallas
+
+<div align="center">
+  <img src="./assets/v13-home.png" alt="Home — Hábitos diarios con recordatorios" width="23%" />
+  <img src="./assets/v13-insights.png" alt="Insights — Billetera monocromática" width="23%" />
+  <img src="./assets/captura-lineas-6m.png" alt="Tendencias Históricas — 4S a 2A" width="23%" />
+  <img src="./assets/captura-liri.png" alt="Diagnóstico Contextual de Liri" width="23%" />
+</div>
 
 ---
 
@@ -48,54 +65,39 @@ Tus datos viven en tu dispositivo. Vos tenés el control total.
 
 > **Importante:** Este repositorio distribuye únicamente los instaladores oficiales (`.apk`) verificados de **Libris Habits**. El código fuente es privado.
 
-1. **[Descargá el APK directo acá (`Libris-Habits-v1.2.0-preview.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.2.0-preview.apk)** o entrá a la pestaña **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
+1. **[Descargá el APK directo acá (`Libris-Habits-v1.3.0.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.0.apk)** o entrá a la pestaña **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
 2. Abrí el archivo descargado desde tu teléfono Android.
-3. Si Android te pide permiso la primera vez, activá **"Permitir desde esta fuente"** (o *"Instalar aplicaciones desconocidas"* para tu navegador/gestor de archivos).
+3. Si Android te pide permiso la primera vez, activá **"Permitir desde esta fuente"** (o *"Instalar aplicaciones desconocidas"*).
 4. Tocá **Instalar** y abrí **Libris Habits**.
+5. *(Opcional)* Para agregar el **Widget**: mantené presionada tu pantalla de inicio → **Widgets** → buscá **Libris Habits · Hoy** y arrastralo al escritorio.
 
-*(Opcional)* Podés verificar la integridad del APK comparando el hash **SHA-256** publicado en `SHA256SUMS.txt` dentro de cada Release.
+*(Verificación opcional: cada Release incluye el hash **SHA-256** en `SHA256SUMS.txt`.)*
 
 ---
 
 ## Guía rápida de uso
 
-Libris incluye una bienvenida interactiva al abrirla por primera vez. Si querés ir directo al grano:
-
 | Sección | Cómo se usa |
 |---|---|
-| **Home** | Tocá el círculo a la derecha de cada hábito para marcarlo como completado hoy. Mantené presionado un hábito si querés eliminarlo definitivamente, o usá los íconos para **editar** o **archivar**. |
-| **Add (+)** | Creá un hábito nuevo eligiendo nombre, ícono y los días de la semana en los que te toca cumplirlo. |
-| **Insights** | Deslizá horizontalmente en la tarjeta de métricas para alternar entre la **billetera del mes** y los **gráficos de tendencia**. Tocá **Ver Calendario** para revisar cualquier mes y **Diagnóstico Contextual** para abrir el reporte de **Liri**. |
-| **Settings** | Activá tu recordatorio diario, **exportá/importá backups `.json`** o restaurá hábitos archivados. |
-
----
-
-## 100% Gratis, sin cuentas y sin anuncios
-
-Todas las herramientas de **Libris Habits** están desbloqueadas y disponibles de forma **completamente gratuita**:
-
-- Hábitos diarios y programación flexible por días de la semana.
-- Modo oscuro y modo claro monocromático.
-- Mini calendario semanal y calendario mensual navegable.
-- Métricas por hábito (billetera mensual) y series temporales (`4S`, `8S`, `6M`, `12M`, `2A`).
-- Diagnóstico contextual completo de **Liri (IA Local / Offline)**.
-- Condecoraciones, recordatorios locales y backups `.json`.
+| **Home** | Tocá un hábito o su círculo para marcarlo hoy. Mantené presionado para eliminarlo, o tocá el **lápiz** para editar su nombre y activar su **recordatorio horario individual**. |
+| **Add (+)** | Creá un hábito nuevo eligiendo nombre, ícono, días de la semana y hora de recordatorio opcional. |
+| **Insights** | Deslizá en la tarjeta de métricas para alternar entre la **billetera del mes** y los **gráficos de tendencia (`4S`–`2A`)**. Tocá el botón **Compartir** arriba a la derecha para crear tu póster **Memento Mori / Wrapped**, o abrí **Liri** para el diagnóstico contextual offline. |
+| **Settings** | Activá el recordatorio general, **exportá/importá backups `.json`** o restaurá hábitos archivados. |
 
 ---
 
 ## Privacidad y arquitectura Local-First
 
-- **Sin cuentas obligatorias.**
-- **Sin anuncios ni rastreadores.**
-- **Sin servidores externos guardando tu vida diaria:** todos tus hábitos e historial permanecen almacenados localmente en tu teléfono.
+- **100% gratis, sin anuncios y sin rastreadores.**
+- **Sin cuentas obligatorias:** todos tus hábitos, notificaciones y diagnósticos de Liri corren **100% offline** en tu teléfono.
 - Podés llevarte tus datos cuando quieras en formato `.json` desde **Settings → Exportar**.
 
 ---
 
 ## Soporte y feedback
 
-¿Encontraste un bug o tenés una sugerencia para mejorar Libris?  
-Abrí un **[Issue](https://github.com/Draggypy/libris-habits/issues)** en este repositorio indicando tu modelo de teléfono, versión de Android y los pasos para reproducirlo.
+¿Encontraste un bug o tenés una sugerencia?  
+Abrí un **[Issue](https://github.com/Draggypy/libris-habits/issues)** indicando tu modelo de teléfono, versión de Android y los pasos para reproducirlo.
 
 ---
 
