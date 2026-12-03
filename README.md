@@ -7,7 +7,7 @@
 **Tu disciplina diaria, medida con precisión.**  
 *100% Gratis · Monocromo · Widgets · Memento Mori · IA Offline (Liri)*
 
-[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.3.0)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.0.apk)
+[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.3.1)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.1.apk)
 [![Ver Releases](https://img.shields.io/badge/GitHub-Ver%20Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
 [![Privacidad](https://img.shields.io/badge/Privacidad-100%25%20Offline-303030?style=for-the-badge)](#privacidad-y-arquitectura-local-first)
 
@@ -65,7 +65,7 @@ Tus datos viven en tu dispositivo. Todas las herramientas están desbloqueadas y
 
 > **Importante:** Este repositorio distribuye únicamente los instaladores oficiales (`.apk`) verificados de **Libris Habits**. El código fuente es privado.
 
-1. **[Descargá el APK directo acá (`Libris-Habits-v1.3.0.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.0.apk)** o entrá a la pestaña **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
+1. **[Descargá el APK directo acá (`Libris-Habits-v1.3.1.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.1.apk)** o entrá a la pestaña **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
 2. Abrí el archivo descargado desde tu teléfono Android.
 3. Si Android te pide permiso la primera vez, activá **"Permitir desde esta fuente"** (o *"Instalar aplicaciones desconocidas"*).
 4. Tocá **Instalar** y abrí **Libris Habits**.
