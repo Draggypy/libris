@@ -5,9 +5,9 @@
 # Libris Habits
 
 **Construí disciplina sin ruido.**  
-*Tu rastreador de hábitos monocromático para Android · 100% Gratis · 100% Offline*
+*Tu rastreador de hábitos monocromático para Android · Fase Beta · 100% Gratis · 100% Offline*
 
-[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.3.5)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.5.apk)
+[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.0.0%20Beta)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.0.0-beta.apk)
 [![Ver Releases](https://img.shields.io/badge/GitHub-Ver%20Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
 [![Privacidad](https://img.shields.io/badge/Privacidad-Local--First-303030?style=for-the-badge)](#privacidad-y-arquitectura-local-first)
 
@@ -99,13 +99,13 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 
 > **Importante:** Este repositorio distribuye únicamente los instaladores oficiales (`.apk`) firmados y verificados de **Libris Habits**. El código fuente es privado.
 
-1. **[Descargá el APK oficial acá (`Libris-Habits-v1.3.5.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.5.apk)** o entrá a **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
+1. **[Descargá el APK oficial acá (`Libris-Habits-v1.0.0-beta.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.0.0-beta.apk)** o entrá a **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
 2. Abrí el archivo `.apk` desde tu teléfono Android.
 3. Si Android te pide permiso la primera vez, activá **"Permitir desde esta fuente"** (*Instalar aplicaciones desconocidas*).
 4. Tocá **Instalar** y abrí **Libris Habits**.
 5. *(Opcional)* Para agregar el **Widget**: mantené presionada tu pantalla de inicio → **Widgets** → elegí **Libris Habits · Hoy**.
 
-*(Verificación opcional: cada Release incluye el hash **SHA-256** en `SHA256SUMS.txt`. A partir de `v1.3.1+`, todas las actualizaciones se instalan encima sin desinstalar ni perder datos.)*
+*(Verificación opcional: cada lanzamiento incluye su hash **SHA-256** en `SHA256SUMS.txt`. Todas las actualizaciones futuras se instalan directo encima sin desinstalar ni perder datos.)*
 
 ---
 
@@ -125,7 +125,6 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 - **100% gratis, sin anuncios y sin rastreadores.**
 - **Sin registro ni servidores:** tus hábitos, notificaciones, widgets y análisis de Liri corren **100% offline** en tu dispositivo.
 - **Portabilidad total:** exportá e importá todo tu historial cuando quieras en formato `.json` desde **Settings → Datos**.
-- **Endurecimiento y verificación:** cada APK oficial incluye firma criptográfica persistente, verificación anti-manipulación y controles alineados con OWASP MASVS-L2 e ISO/IEC 27001/27034 ([ver `SECURITY.md`](./SECURITY.md)).
 
 ---
 
@@ -167,4 +166,4 @@ Hola, soy **Gianni Escandriolo**. Diseño y construyo herramientas minimalistas,
 
 ---
 
-<sub>© 2026 **Gianni Escandriolo** · Todos los derechos reservados. El instalador oficial de **Libris Habits** se distribuye de forma gratuita para uso personal; queda prohibida su redistribución modificada o ingeniería inversa sin autorización del autor.</sub>
+<sub>© 2026 **Gianni Escandriolo** · **Libris Habits** está en fase beta y se distribuye de forma gratuita para uso personal. Descargá siempre la versión oficial desde este repositorio.</sub>

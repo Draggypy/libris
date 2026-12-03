@@ -6,7 +6,7 @@
 
 ---
 
-## Controles de seguridad implementados (`v1.3.5+`)
+## Controles de seguridad implementados (`v1.0.0-beta+`)
 
 | Dominio | Estándar de referencia | Controles activos en Release |
 |---|---|---|
@@ -28,7 +28,7 @@ Antes de instalar, podés validar la integridad y autenticidad del instalador of
    ```
 2. **Verificar firma oficial de Libris Habits (`apksigner`):**
    ```bash
-   apksigner verify --print-certs Libris-Habits-v1.3.5.apk
+   apksigner verify --print-certs Libris-Habits-v1.0.0-beta.apk
    ```
    Huella oficial del certificado de firma (**SHA-256**):
    ```text
