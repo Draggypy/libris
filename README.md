@@ -16,7 +16,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Hábitos diarios en diseño monocromático" width="460" />
+  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Rastreador de hábitos Android gratis, minimalista, monocromático y 100% offline" width="460" />
 </div>
 
 ---
@@ -39,7 +39,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 1. Métricas de precisión: Billetera mensual y Tendencias (`4S` a `2A`)
 
 <div align="center">
-  <img src="./assets/marketing-v-02-insights.gif" alt="Libris Insights — Billetera monocromática y tendencias históricas" width="460" />
+  <img src="./assets/marketing-v-02-insights.gif" alt="Libris Habits Insights — Billetera mensual de hábitos y gráficos de rendimiento de 4 semanas a 2 años" width="460" />
 </div>
 
 - **Billetera de rendimiento:** mirá de un vistazo tus hábitos ordenados por porcentaje mensual y comparados contra el mes anterior.
@@ -63,7 +63,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 3. Widget nativo 4×2, recordatorios individuales y actualización in-app
 
 <div align="center">
-  <img src="./assets/marketing-v-04-widget.gif" alt="Widget nativo Android 4x2 y notificaciones con ícono L·" width="460" />
+  <img src="./assets/marketing-v-04-widget.gif" alt="Widget nativo Android 4x2 interactivo y recordatorios de hábitos con ícono L·" width="460" />
 </div>
 
 - **Widget monocromático 4×2 interactivo:** mirá tu avance del día y marcá hábitos directamente desde la pantalla de inicio de Android, sincronizado al instante.
@@ -128,6 +128,19 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 
 ---
 
+## Preguntas frecuentes
+
+- **¿Libris Habits es realmente gratis?**  
+  Sí. Todas las funciones (hábitos ilimitados, métricas de hasta 2 años, Liri offline, widget 4×2, recordatorios individuales, Memento Mori y Wrapped) están desbloqueadas sin suscripciones ni anuncios.
+- **¿Funciona sin internet y sin crear cuenta?**  
+  Sí. Es **100% local-first**: tus hábitos, rachas y análisis viven únicamente en tu teléfono Android.
+- **¿Cómo actualizo a una versión nueva sin perder mis hábitos?**  
+  La app te avisa cuando hay una versión nueva y te permite actualizar directamente desde adentro (o descargando el nuevo `.apk` desde [Releases](https://github.com/Draggypy/libris-habits/releases/latest)) instalando encima sin desinstalar ni borrar tus datos.
+- **¿Cómo respaldo o muevo mi historial a otro teléfono?**  
+  Desde **Settings → Datos → Exportar** generás un archivo `.json` con todo tu historial y lo importás en cualquier dispositivo cuando quieras.
+
+---
+
 ## Soporte y feedback
 
 ¿Encontraste un bug o tenés una idea para mejorar Libris?  
@@ -135,9 +148,22 @@ Abrí un **[Issue](https://github.com/Draggypy/libris-habits/issues)** indicando
 
 ---
 
-## Créditos y Licencia
+## Sobre el creador
 
-Creado y diseñado por **Gianni Escandriolo**.  
-© 2026 Gianni Escandriolo · Todos los derechos reservados.
+Hola, soy **Gianni Escandriolo**. Diseño y construyo herramientas minimalistas, sistemas prácticos y productos digitales enfocados en claridad, disciplina y ejecución real.
 
-*El instalador oficial se distribuye de forma gratuita para uso personal. Queda prohibida la redistribución modificada o ingeniería inversa sin autorización del autor.*
+- **Videos y proceso en vivo:** en [`@giannescan`](https://instagram.com/giannescan) comparto videos sobre cómo construyo estas aplicaciones, sistemas de trabajo, hábitos y proyectos desde cero.
+- **Otros proyectos — Attos:** también lidero **[Attos](https://attos.me)** ([`@attos.me`](https://instagram.com/attos.me)), donde desarrollamos **servicios de automatización de atención al cliente y sistemas a medida** para negocios que buscan responder 24/7 con trato cercano y calidad real.
+
+<div align="center">
+
+[![Instagram @giannescan](https://img.shields.io/badge/Instagram-@giannescan-0A0A0A?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/giannescan)
+[![Web Attos](https://img.shields.io/badge/Attos-attos.me-181818?style=for-the-badge&logo=googlechrome&logoColor=white)](https://attos.me)
+[![Instagram @attos.me](https://img.shields.io/badge/Instagram-@attos.me-262626?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/attos.me)
+[![GitHub @Draggypy](https://img.shields.io/badge/GitHub-@Draggypy-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy)
+
+</div>
+
+---
+
+<sub>© 2026 **Gianni Escandriolo** · Todos los derechos reservados. El instalador oficial de **Libris Habits** se distribuye de forma gratuita para uso personal; queda prohibida su redistribución modificada o ingeniería inversa sin autorización del autor.</sub>
