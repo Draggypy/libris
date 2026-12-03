@@ -16,7 +16,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/marketing-v-01-hero.png" alt="Libris Habits — Hábitos diarios en diseño monocromático" width="480" />
+  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Hábitos diarios en diseño monocromático" width="460" />
 </div>
 
 ---
@@ -39,7 +39,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 1. Métricas de precisión: Billetera mensual y Tendencias (`4S` a `2A`)
 
 <div align="center">
-  <img src="./assets/marketing-v-02-insights.png" alt="Libris Insights — Billetera monocromática y tendencias históricas" width="480" />
+  <img src="./assets/marketing-v-02-insights.gif" alt="Libris Insights — Billetera monocromática y tendencias históricas" width="460" />
 </div>
 
 - **Billetera de rendimiento:** mirá de un vistazo tus hábitos ordenados por porcentaje mensual y comparados contra el mes anterior.
@@ -51,7 +51,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 2. Liri · Diagnóstico contextual 100% offline
 
 <div align="center">
-  <img src="./assets/marketing-v-03-liri.png" alt="Liri — Diagnóstico contextual offline en Libris Habits" width="480" />
+  <img src="./assets/marketing-v-03-liri.gif" alt="Liri — Diagnóstico contextual offline en Libris Habits" width="460" />
 </div>
 
 - **Lectura inmediata de tu constancia:** Liri calcula tu métrica clave, detecta si venís en alza o caída, destaca tu mejor racha y te indica tu próximo foco del día.
@@ -63,7 +63,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 3. Widget nativo 4×2, recordatorios individuales y actualización in-app
 
 <div align="center">
-  <img src="./assets/marketing-v-04-widget.png" alt="Widget nativo Android 4x2 y notificaciones con ícono L·" width="480" />
+  <img src="./assets/marketing-v-04-widget.gif" alt="Widget nativo Android 4x2 y notificaciones con ícono L·" width="460" />
 </div>
 
 - **Widget monocromático 4×2 interactivo:** mirá tu avance del día y marcá hábitos directamente desde la pantalla de inicio de Android, sincronizado al instante.
@@ -75,7 +75,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 4. Libris Social: Wrapped editorial, Memento Mori y Calendario (`1080×1920`)
 
 <div align="center">
-  <img src="./assets/marketing-v-05-social.png" alt="Libris Social — Wrapped mensual y Memento Mori 365 días en edición Dark y Paper" width="480" />
+  <img src="./assets/marketing-v-05-social.gif" alt="Libris Social — Wrapped mensual y Memento Mori 365 días en edición Dark y Paper" width="460" />
 </div>
 
 - **Wrapped del Mes:** póster editorial con tu cumplimiento global, ritmo día por día y tabla rankeada de tus hábitos.
