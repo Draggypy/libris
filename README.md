@@ -7,7 +7,7 @@
 **Construí disciplina sin ruido.**  
 *Tu rastreador de hábitos monocromático para Android · 100% Gratis · 100% Offline*
 
-[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.3.3)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.3.apk)
+[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.3.4)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.4.apk)
 [![Ver Releases](https://img.shields.io/badge/GitHub-Ver%20Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
 [![Privacidad](https://img.shields.io/badge/Privacidad-Local--First-303030?style=for-the-badge)](#privacidad-y-arquitectura-local-first)
 
@@ -99,7 +99,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 
 > **Importante:** Este repositorio distribuye únicamente los instaladores oficiales (`.apk`) firmados y verificados de **Libris Habits**. El código fuente es privado.
 
-1. **[Descargá el APK oficial acá (`Libris-Habits-v1.3.3.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.3.apk)** o entrá a **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
+1. **[Descargá el APK oficial acá (`Libris-Habits-v1.3.4.apk`)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.3.4.apk)** o entrá a **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
 2. Abrí el archivo `.apk` desde tu teléfono Android.
 3. Si Android te pide permiso la primera vez, activá **"Permitir desde esta fuente"** (*Instalar aplicaciones desconocidas*).
 4. Tocá **Instalar** y abrí **Libris Habits**.
@@ -125,6 +125,7 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 - **100% gratis, sin anuncios y sin rastreadores.**
 - **Sin registro ni servidores:** tus hábitos, notificaciones, widgets y análisis de Liri corren **100% offline** en tu dispositivo.
 - **Portabilidad total:** exportá e importá todo tu historial cuando quieras en formato `.json` desde **Settings → Datos**.
+- **Endurecimiento y verificación:** cada APK oficial incluye firma criptográfica persistente, verificación anti-manipulación y controles alineados con OWASP MASVS-L2 e ISO/IEC 27001/27034 ([ver `SECURITY.md`](./SECURITY.md)).
 
 ---
 
