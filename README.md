@@ -16,7 +16,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Rastreador de hábitos Android gratis, minimalista, monocromático y 100% offline" width="460" />
+  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Rastreador de hábitos Android gratis, minimalista, monocromático y offline-first" width="460" />
 </div>
 
 ---
@@ -48,10 +48,10 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 
 ---
 
-### 2. Liri · Diagnóstico contextual 100% offline
+### 2. Liri · Diagnóstico contextual local (en tu dispositivo)
 
 <div align="center">
-  <img src="./assets/marketing-v-03-liri.gif" alt="Liri — Diagnóstico contextual offline en Libris Habits" width="460" />
+  <img src="./assets/marketing-v-03-liri.gif" alt="Liri — Diagnóstico contextual local en Libris Habits" width="460" />
 </div>
 
 - **Lectura inmediata de tu constancia:** Liri calcula tu métrica clave, detecta si venís en alza o caída, destaca tu mejor racha y te indica tu próximo foco del día.
@@ -123,8 +123,8 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ## Privacidad y arquitectura Local-First
 
 - **100% gratis, sin anuncios y sin rastreadores.**
-- **Sin registro y datos locales:** tus hábitos, notificaciones, widgets y análisis de Liri viven en tu dispositivo.
-- **Offline-first (modo híbrido):** la app funciona con tus datos en local; la conexión a internet se usa solo cuando hace falta para activación o actualización segura.
+- **Tus datos quedan en tu dispositivo:** hábitos, notificaciones, widgets y análisis de Liri se guardan y procesan de forma local en tu teléfono. No hay cuentas ni servidores de tus datos.
+- **Offline-first (modo híbrido, sin sorpresas):** el uso diario funciona en local. La conexión a internet se usa solo en momentos puntuales: **activar la app de forma segura** (una sola vez) y **buscar/descargar actualizaciones** cuando vos lo elegís. No se usan servidores para leer tus hábitos ni para rastrearte.
 - **Portabilidad total:** exportá e importá todo tu historial cuando quieras en formato `.json` desde **Settings → Datos**.
 
 ---
