@@ -123,7 +123,8 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ## Privacidad y arquitectura Local-First
 
 - **100% gratis, sin anuncios y sin rastreadores.**
-- **Sin registro ni servidores:** tus hábitos, notificaciones, widgets y análisis de Liri corren **100% offline** en tu dispositivo.
+- **Sin registro y datos locales:** tus hábitos, notificaciones, widgets y análisis de Liri viven en tu dispositivo.
+- **Offline-first (modo híbrido):** la app funciona con tus datos en local; la conexión a internet se usa solo cuando hace falta para activación o actualización segura.
 - **Portabilidad total:** exportá e importá todo tu historial cuando quieras en formato `.json` desde **Settings → Datos**.
 
 ---
@@ -131,9 +132,9 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ## Preguntas frecuentes
 
 - **¿Libris Habits es realmente gratis?**  
-  Sí. Todas las funciones (hábitos ilimitados, métricas de hasta 2 años, Liri offline, widget 4×2, recordatorios individuales, Memento Mori y Wrapped) están desbloqueadas sin suscripciones ni anuncios.
-- **¿Funciona sin internet y sin crear cuenta?**  
-  Sí. Es **100% local-first**: tus hábitos, rachas y análisis viven únicamente en tu teléfono Android.
+  Sí. Todas las funciones (hábitos ilimitados, métricas de hasta 2 años, Liri en el dispositivo, widget 4×2, recordatorios individuales, Memento Mori y Wrapped) están desbloqueadas sin suscripciones ni anuncios.
+- **¿Funciona sin crear cuenta? ¿Necesita internet?**  
+  No requiere crear cuenta. Tus hábitos, rachas y análisis viven en tu teléfono (local-first). La conexión a internet solo se usa cuando hace falta para activación o actualización segura de la app.
 - **¿Cómo actualizo a una versión nueva sin perder mis hábitos?**  
   La app te avisa cuando hay una versión nueva y te permite actualizar directamente desde adentro (o descargando el nuevo `.apk` desde [Releases](https://github.com/Draggypy/libris-habits/releases/latest)) instalando encima sin desinstalar ni borrar tus datos.
 - **¿Cómo respaldo o muevo mi historial a otro teléfono?**  
