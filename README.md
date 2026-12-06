@@ -5,7 +5,7 @@
 # Libris Habits
 
 **Construí disciplina sin ruido.**  
-*Tu rastreador de hábitos monocromático para Android · Fase Beta · 100% Gratis · 100% Offline*
+*Tu rastreador de hábitos monocromático para Android · Local-First · Fase Beta · 100% Gratis*
 
 [![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK%20(v1.0.1%20Beta)-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest/download/Libris-Habits-v1.0.1-beta.apk)
 [![Ver Releases](https://img.shields.io/badge/GitHub-Ver%20Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
@@ -16,21 +16,21 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Rastreador de hábitos Android gratis, minimalista, monocromático y offline-first" width="460" />
+  <img src="./assets/marketing-v-01-hero.gif" alt="Libris Habits — Rastreador de hábitos Android gratis, minimalista, monocromático y local-first" width="460" />
 </div>
 
 ---
 
 ## ¿Qué es Libris Habits?
 
-La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas obligatorias, muros de pago y anuncios. **Libris Habits** hace exactamente lo contrario: elimina toda fricción visual para que te concentres únicamente en cumplir tu día.
+La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas obligatorias, suscripciones y servidores donde quedan tus datos. **Libris Habits** está construida bajo una arquitectura **Local-First**: tus hábitos, rachas y métricas viven únicamente en tu teléfono, con control total para exportar e importar tu historial en `.json` cuando quieras.
 
 | | Lo que ofrece Libris |
 |---|---|
+| **Arquitectura Local-First** | Tus datos viven en tu dispositivo, sin nube ni cuentas obligatorias. Exportá e importá tu historial completo en `.json` cuando quieras. |
 | **Cero suscripciones** | Todas las funciones están desbloqueadas y son **100% gratuitas**. |
-| **Cero cuentas ni nube** | Tus hábitos, rachas y métricas viven únicamente en tu teléfono (**Local-First**). |
 | **Cero ruido visual** | Estética monocromática real: la jerarquía la da la luz, nunca un color de más. |
-| **Actualizaciones directas** | Cuando sale una versión nueva, la app te avisa y se actualiza directo encima sin perder un solo dato. |
+| **Modelo híbrido simple** | Usás tu día a día en local; la conexión se utiliza únicamente al activar la app al entrar por primera vez y para buscar actualizaciones. |
 
 ---
 
@@ -51,11 +51,11 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ### 2. Liri · Diagnóstico contextual local (en tu dispositivo)
 
 <div align="center">
-  <img src="./assets/marketing-v-03-liri.gif" alt="Liri — Diagnóstico contextual local en Libris Habits" width="460" />
+  <img src="./assets/marketing-v-03-liri.gif" alt="Liri — Diagnóstico contextual Local-First en Libris Habits" width="460" />
 </div>
 
 - **Lectura inmediata de tu constancia:** Liri calcula tu métrica clave, detecta si venís en alza o caída, destaca tu mejor racha y te indica tu próximo foco del día.
-- **Privacidad absoluta:** corre íntegramente en tu dispositivo sin enviar datos a servidores externos.
+- **Procesamiento Local-First:** analiza tu historial íntegramente dentro de tu dispositivo, sin enviar tus hábitos a la nube.
 - **Condecoraciones:** desbloqueá hitos de constancia sin gamificación infantil ni distracciones.
 
 ---
@@ -123,9 +123,9 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 ## Privacidad y arquitectura Local-First
 
 - **100% gratis, sin anuncios y sin rastreadores.**
-- **Tus datos quedan en tu dispositivo:** hábitos, notificaciones, widgets y análisis de Liri se guardan y procesan de forma local en tu teléfono. No hay cuentas ni servidores de tus datos.
-- **Offline-first (modo híbrido, sin sorpresas):** el uso diario funciona en local. La conexión a internet se usa solo en momentos puntuales: **activar la app de forma segura** (una sola vez) y **buscar/descargar actualizaciones** cuando vos lo elegís. No se usan servidores para leer tus hábitos ni para rastrearte.
-- **Portabilidad total:** exportá e importá todo tu historial cuando quieras en formato `.json` desde **Settings → Datos**.
+- **Local-First real:** tus hábitos, rachas, métricas, recordatorios, widgets y análisis de Liri viven exclusivamente en tu teléfono. No hay cuentas ni servidores guardando tu información personal.
+- **Modelo híbrido transparente:** tu actividad diaria corre en local. La conexión a internet se utiliza únicamente para la **activación inicial de la app al entrar** y para **buscar o descargar actualizaciones** cuando vos lo elegís.
+- **Portabilidad total (`.json`):** tus datos son tuyos; exportá e importá todo tu historial en formato `.json` desde **Settings → Datos** para respaldarlo o moverlo a otro dispositivo cuando quieras.
 
 ---
 
@@ -133,8 +133,8 @@ La mayoría de las apps de hábitos te llenan de colores estridentes, cuentas ob
 
 - **¿Libris Habits es realmente gratis?**  
   Sí. Todas las funciones (hábitos ilimitados, métricas de hasta 2 años, Liri en el dispositivo, widget 4×2, recordatorios individuales, Memento Mori y Wrapped) están desbloqueadas sin suscripciones ni anuncios.
-- **¿Funciona sin crear cuenta? ¿Necesita internet?**  
-  No requiere crear cuenta. Tus hábitos, rachas y análisis viven en tu teléfono (local-first). La conexión a internet solo se usa cuando hace falta para activación o actualización segura de la app.
+- **¿Por qué usa arquitectura Local-First y cuándo pide internet?**  
+  Porque tus hábitos y métricas no dependen de ninguna nube: todo se guarda en tu dispositivo y podés exportar/importar tu `.json` cuando quieras. Solo necesitás conexión a internet para activar la app al entrar por primera vez (o tras reinstalar) y cuando buscás actualizaciones.
 - **¿Cómo actualizo a una versión nueva sin perder mis hábitos?**  
   La app te avisa cuando hay una versión nueva y te permite actualizar directamente desde adentro (o descargando el nuevo `.apk` desde [Releases](https://github.com/Draggypy/libris-habits/releases/latest)) instalando encima sin desinstalar ni borrar tus datos.
 - **¿Cómo respaldo o muevo mi historial a otro teléfono?**  
