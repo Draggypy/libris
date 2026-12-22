@@ -5,7 +5,7 @@
 # Libris Habits
 
 **Construí disciplina sin ruido.**  
-*Rastreador de hábitos monocromático y Local-First para Android · Offline · Sin cuentas · 100% Gratis*
+*Tracker y registro de hábitos monocromático y Local-First para Android · Offline · Sin cuentas · 100% Gratis*
 
 [![Descargar APK](https://img.shields.io/badge/Android-Descargar%20Último%20APK-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
 [![Ver Releases](https://img.shields.io/badge/GitHub-Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases)
@@ -24,7 +24,7 @@
 
 ## ¿Qué es Libris Habits?
 
-La mayoría de los rastreadores de hábitos te distraen con colores estridentes, cuentas obligatorias, suscripciones y servidores donde quedan tus datos personales. **Libris Habits** es un *habit tracker* para Android diseñado bajo una filosofía **Local-First** y estética **monocromática pura**: tus hábitos, notas, rachas y estadísticas viven únicamente en tu teléfono, con control total para exportar e importar tu historial completo en `.json` cuando quieras.
+La mayoría de las apps de registro de hábitos te distraen con colores estridentes, cuentas obligatorias, suscripciones y servidores donde quedan tus datos personales. **Libris Habits** es un *habit tracker* para Android diseñado bajo una filosofía **Local-First** y estética **monocromática pura**: tus hábitos, notas, rachas y estadísticas viven únicamente en tu teléfono, con control total para exportar e importar tu historial completo en `.json` cuando quieras.
 
 | Pilar | Cómo funciona en Libris Habits |
 |---|---|
@@ -53,7 +53,7 @@ La mayoría de los rastreadores de hábitos te distraen con colores estridentes,
 
 - **Pellizco con 2 dedos (*Pinch-to-Zoom*):** en el calendario mensual, pellizcá con dos dedos para pasar fluidamente a la **cuadrícula anual de los 12 meses** y ver todo tu año de disciplina de un vistazo.
 - **Auditoría día por día:** tocá cualquier fecha del calendario para ver exactamente qué hábitos cumpliste y leer las notas guardadas ese día.
-- **Compartir desde el Calendario (`1080×1440`):** generá imágenes limpias en tema oscuro o claro directamente en tu teléfono:
+- **Compartir tu racha y progreso (`1080×1440`):** generá imágenes limpias en tema oscuro o claro directamente en tu teléfono:
   - **Heatmap anual (12 meses):** grilla completa del año en escala de grises real, filtrable por hábito o vista general.
   - **Póster de líneas minimalista:** curva de evolución por hábito en tipografía *Montserrat*, configurable a **1 año o 2 años**, lista para Stories, WhatsApp o X.
 
@@ -74,7 +74,6 @@ La mayoría de los rastreadores de hábitos te distraen con colores estridentes,
 - **Billetera mensual interactiva:** tarjetas apiladas que muestran tu progreso real del mes y tu ritmo actual; tocá cualquier tarjeta para traerla al frente.
 - **Series temporales hasta 2 años:** deslizá en *Insights* (o tocá los indicadores inferiores) para explorar tus curvas en **`1S · 2S · Mes · 3M · 6M · 1A · 2A`**.
 - **Liri · Diagnóstico narrativo 100% local:** motor estadístico offline que corre dentro de tu dispositivo (sin enviar datos a servidores ni usar IA externa) para detectar mejoras, caídas, recuperaciones y qué día de la semana más te cuesta.
-- **Widget nativo Android `4×2`:** consultá tu avance diario y marcá hábitos directo desde tu pantalla de inicio, sincronizado al instante con la app.
 
 ---
 
@@ -82,7 +81,6 @@ La mayoría de los rastreadores de hábitos te distraen con colores estridentes,
 
 1. Descargá el último `.apk` oficial desde **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
 2. Abrí el archivo en tu Android y habilitá *"Instalar apps desconocidas"* si el sistema lo solicita.
-3. *(Opcional)* Para agregar el widget: mantené presionado un espacio libre en tu pantalla de inicio → **Widgets** → elegí **Libris Habits**.
 
 > **Actualizaciones sin perder datos:** la app verifica nuevas versiones desde *Settings* y permite actualizar instalando directo encima, conservando intactos todos tus hábitos y notas. Cada lanzamiento incluye su archivo `SHA256SUMS.txt` y firma verificable (ver [`SECURITY.md`](./SECURITY.md)).
 
@@ -102,7 +100,7 @@ La mayoría de los rastreadores de hábitos te distraen con colores estridentes,
 ## Privacidad y arquitectura Local-First
 
 - **Sin cuentas ni nube:** no existe registro, correo obligatorio ni base de datos externa con tus hábitos o notas.
-- **100% offline en tu día a día:** el seguimiento, calendario, notas, recordatorios, widget y análisis de Liri funcionan completamente sin internet.
+- **100% offline en tu día a día:** el seguimiento, calendario, notas, recordatorios y análisis de Liri funcionan completamente sin internet.
 - **Conexión mínima y transparente:** la red se utiliza únicamente para la activación de integridad de la instalación al abrir por primera vez y cuando buscás actualizaciones.
 - **Respaldo portátil (`.json`):** exportá o restaurá todo tu historial en cualquier momento desde *Settings → Datos*.
 
@@ -111,7 +109,7 @@ La mayoría de los rastreadores de hábitos te distraen con colores estridentes,
 ## Preguntas frecuentes
 
 - **¿Libris Habits es gratis?**  
-  Sí. Todas las funciones (hábitos ilimitados, notas con fecha, calendario 12 meses, compartir heatmap y póster de líneas, niveles de disciplina, Liri offline y widget 4×2) son gratuitas, sin anuncios ni suscripciones.
+  Sí. Todas las funciones (hábitos ilimitados, notas con fecha, calendario 12 meses, compartir tu racha en heatmap y póster de líneas, niveles de disciplina y Liri offline) son gratuitas, sin anuncios ni suscripciones.
 - **¿Cómo abro la vista anual de 12 meses?**  
   Entrá a *Insights → Ver Calendario* y hacé un gesto de pellizco con dos dedos (*pinch-to-zoom*) sobre el calendario mensual.
 - **¿Cómo respaldo mis hábitos y notas si cambio de teléfono?**  
