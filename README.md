@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/cinema-01-home-notes.gif" alt="Libris Habits — Home minimalista monocromático, isla dinámica continua y notas con fecha por hábito" width="100%" />
+  <img src="./assets/cinema-01-home-notes.gif" alt="Libris Habits — Home minimalista monocromático, barra dinámica de días y notas con fecha por hábito" width="100%" />
 </div>
 
 ---
@@ -37,9 +37,9 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 
 ## Experiencia de uso
 
-### 1. Home minimalista, Isla dinámica continua y Notas con fecha
+### 1. Home minimalista, Barra dinámica de días y Notas con fecha
 
-- **Isla dinámica arrastrable:** deslizá el dedo suavemente de izquierda a derecha sobre la barra superior de días para navegar tu historial sin saltos bruscos ni botones extra, con bordes difuminados limpios.
+- **Barra dinámica arrastrable:** deslizá el dedo suavemente de izquierda a derecha sobre la barra superior de días para navegar tu historial sin saltos bruscos ni botones extra, con bordes difuminados limpios.
 - **Notas por hábito con sello de fecha y hora:** tocá el nombre de cualquier hábito para abrir su bitácora privada y registrar cómo te fue ese día (hasta 5.000 caracteres, emojis monocromos y fecha/hora automática impresa al escribir y editar).
 - **Marcado rápido y sin fricción:** tocá el círculo para completar el hábito o mantené presionado si necesitás eliminarlo.
 
@@ -90,7 +90,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 
 | Sección | Qué podés hacer |
 |---|---|
-| **Home** | Deslizá la **isla dinámica** para recorrer días. Tocá el círculo para marcar hoy, tocá el hábito para abrir sus **notas con fecha**, o mantené presionado para eliminar. |
+| **Home** | Deslizá la **barra dinámica** para recorrer días. Tocá el círculo para marcar hoy, tocá el hábito para abrir sus **notas con fecha**, o mantené presionado para eliminar. |
 | **Add (`+`)** | Creá un hábito eligiendo nombre, ícono monocromo, días de la semana, hora y **nivel de disciplina** (`Tranquilo · Normal · Estricto · Hard`). |
 | **Insights** | Deslizá entre la **Billetera mensual** y las **Series temporales** (`4S`–`2A`). Abrí **Liri** para el diagnóstico offline o **Ver Calendario** para hacer *pinch-to-zoom* (12 meses) y **Compartir**. |
 | **Settings** | Activá notificaciones y **Silencio nocturno**, alterná entre **Modo oscuro / claro**, efectos de sonido, **Exportar / Importar `.json`** y búsqueda de actualizaciones. |
