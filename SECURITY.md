@@ -1,6 +1,6 @@
-# Política de Seguridad y Arquitectura Defensiva — Libris Habits
+# Política de Seguridad y Arquitectura Defensiva — Libris
 
-**Libris Habits** está diseñada bajo un modelo **Local-First** (cero cuentas, cero servidores propios, cero rastreadores) e implementa controles técnicos de endurecimiento alineados con **OWASP MASVS-L2** (*Storage, Network, Platform, Code y Resilience*), **ISO/IEC 27001 (Anexo A.8.25 – A.8.28)** e **ISO/IEC 27034** (*Application Security*).
+**Libris** está diseñada bajo un modelo **Local-First** (cero cuentas, cero servidores propios, cero rastreadores) e implementa controles técnicos de endurecimiento alineados con **OWASP MASVS-L2** (*Storage, Network, Platform, Code y Resilience*), **ISO/IEC 27001 (Anexo A.8.25 – A.8.28)** e **ISO/IEC 27034** (*Application Security*).
 
 > *Nota de transparencia:* Esta alineación refleja prácticas de ingeniería de seguridad verificadas en cada compilación oficial; no constituye una certificación formal auditada por un organismo externo acreditado.
 
@@ -26,7 +26,7 @@ Antes de instalar, podés validar la integridad y autenticidad del instalador of
    ```bash
    sha256sum -c SHA256SUMS.txt
    ```
-2. **Verificar firma oficial de Libris Habits (`apksigner`):**
+2. **Verificar firma oficial de Libris (`apksigner`):**
    ```bash
    apksigner verify --print-certs Libris-Habits-v1.0.2-beta.apk
    ```

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/libris-logo-512.png" alt="Libris Habits" width="88" height="88" />
+<img src="./assets/libris-logo-512.png" alt="Libris" width="88" height="88" />
 
-# Libris Habits
+# Libris
 
 **Construí disciplina sin ruido.**  
 *Tracker y registro de hábitos monocromático y Local-First para Android · Offline · Sin cuentas · 100% Gratis*
@@ -17,16 +17,16 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/cinema-01-home-notes.gif" alt="Libris Habits — Home minimalista monocromático, barra dinámica de días y notas con fecha por hábito" width="100%" />
+  <img src="./assets/cinema-01-home-notes.gif" alt="Libris — Home minimalista monocromático, barra dinámica de días y notas con fecha por hábito" width="100%" />
 </div>
 
 ---
 
-## ¿Qué es Libris Habits?
+## ¿Qué es Libris?
 
-La mayoría de las apps de registro de hábitos te distraen con colores estridentes, cuentas obligatorias, suscripciones y servidores donde quedan tus datos personales. **Libris Habits** es un *habit tracker* para Android diseñado bajo una filosofía **Local-First** y estética **monocromática pura**: tus hábitos, notas, rachas y estadísticas viven únicamente en tu teléfono, con control total para exportar e importar tu historial completo en `.json` cuando quieras.
+La mayoría de las apps de registro de hábitos te distraen con colores estridentes, cuentas obligatorias, suscripciones y servidores donde quedan tus datos personales. **Libris** es un *habit tracker* para Android diseñado bajo una filosofía **Local-First** y estética **monocromática pura**: tus hábitos, notas, rachas y estadísticas viven únicamente en tu teléfono, con control total para exportar e importar tu historial completo en `.json` cuando quieras.
 
-| Pilar | Cómo funciona en Libris Habits |
+| Pilar | Cómo funciona en Libris |
 |---|---|
 | **Local-First y Offline** | Tus hábitos, notas y métricas viven en tu dispositivo. Sin cuentas, sin nube obligatoria y sin anuncios. |
 | **Estética Monocromática** | Interfaz minimalista en modo oscuro o claro (configurable en *Settings*), donde la jerarquía la da la luz y nunca un color de más. |
@@ -48,7 +48,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 ### 2. Calendario interactivo con Pinch-to-Zoom (12 meses) y Compartir progreso
 
 <div align="center">
-  <img src="./assets/cinema-02-calendar-share.gif" alt="Libris Habits — Calendario mensual interactivo, gesto pinch-to-zoom de 2 dedos a 12 meses y exportación Heatmap y Póster de Líneas" width="100%" />
+  <img src="./assets/cinema-02-calendar-share.gif" alt="Libris — Calendario mensual interactivo, gesto pinch-to-zoom de 2 dedos a 12 meses y exportación Heatmap y Póster de Líneas" width="100%" />
 </div>
 
 - **Pellizco con 2 dedos (*Pinch-to-Zoom*):** en el calendario mensual, pellizcá con dos dedos para pasar fluidamente a la **cuadrícula anual de los 12 meses** y ver todo tu año de disciplina de un vistazo.
@@ -62,7 +62,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 ### 3. Niveles de disciplina, Billetera mensual, Tendencias (`1S`–`2A`) y Liri Offline
 
 <div align="center">
-  <img src="./assets/cinema-03-insights-discipline.gif" alt="Libris Habits — Notificaciones con niveles Tranquilo, Normal, Estricto y Hard, Billetera mensual, Series temporales de 2 años y diagnóstico local Liri" width="100%" />
+  <img src="./assets/cinema-03-insights-discipline.gif" alt="Libris — Notificaciones con niveles Tranquilo, Normal, Estricto y Hard, Billetera mensual, Series temporales de 2 años y diagnóstico local Liri" width="100%" />
 </div>
 
 - **Notificaciones con 4 niveles de disciplina:** configurá una hora por hábito y elegí cuánto querés que te insista durante el día:
@@ -108,7 +108,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 
 ## Preguntas frecuentes
 
-- **¿Libris Habits es gratis?**  
+- **¿Libris es gratis?**  
   Sí. Todas las funciones (hábitos ilimitados, notas con fecha, calendario 12 meses, compartir tu racha en heatmap y póster de líneas, niveles de disciplina y Liri offline) son gratuitas, sin anuncios ni suscripciones.
 - **¿Cómo abro la vista anual de 12 meses?**  
   Entrá a *Insights → Ver Calendario* y hacé un gesto de pellizco con dos dedos (*pinch-to-zoom*) sobre el calendario mensual.
@@ -119,7 +119,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 
 ## Soporte y feedback
 
-¿Encontraste un bug o tenés una sugerencia para mejorar Libris Habits?  
+¿Encontraste un bug o tenés una sugerencia para mejorar Libris?  
 Abrí un **[Issue](https://github.com/Draggypy/libris-habits/issues)** indicando tu modelo de teléfono, versión de Android y los pasos para reproducirlo.
 
 ---
@@ -137,4 +137,4 @@ Desarrollado por **Gianni Escandriolo**. Comparto el proceso de diseño y constr
 
 ---
 
-<sub>© 2026 **Gianni Escandriolo** · **Libris Habits** se distribuye de forma gratuita para uso personal. Descargá siempre el APK oficial desde este repositorio.</sub>
+<sub>© 2026 **Gianni Escandriolo** · **Libris** se distribuye de forma gratuita para uso personal. Descargá siempre el APK oficial desde este repositorio.</sub>
