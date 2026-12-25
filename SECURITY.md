@@ -28,7 +28,7 @@ Antes de instalar, podés validar la integridad y autenticidad del instalador of
    ```
 2. **Verificar firma oficial de Libris (`apksigner`):**
    ```bash
-   apksigner verify --print-certs Libris-Habits-v1.0.2-beta.apk
+   apksigner verify --print-certs Libris-1.1.apk
    ```
    Huella oficial del certificado de firma (**SHA-256**):
    ```text
@@ -40,5 +40,5 @@ Antes de instalar, podés validar la integridad y autenticidad del instalador of
 ## Reporte responsable de vulnerabilidades
 
 Si detectás una vulnerabilidad de seguridad o un fallo en los controles de integridad:
-- Abrí un reporte en **[GitHub Issues](https://github.com/Draggypy/libris-habits/issues)** indicando versión de la app (`Settings → Versión`), modelo de dispositivo y versión de Android, sin incluir datos personales sensibles.
+- Abrí un reporte en **[GitHub Issues](https://github.com/Draggypy/libris/issues)** indicando versión de la app (`Settings → Versión`), modelo de dispositivo y versión de Android, sin incluir datos personales sensibles.
 - Se revisará y corregirá en la siguiente actualización firmada.

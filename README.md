@@ -7,8 +7,8 @@
 **Construí disciplina sin ruido.**  
 *Tracker y registro de hábitos monocromático y Local-First para Android · Offline · Sin cuentas · 100% Gratis*
 
-[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20Último%20APK-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris-habits/releases/latest)
-[![Ver Releases](https://img.shields.io/badge/GitHub-Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris-habits/releases)
+[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20Último%20APK-0A0A0A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Draggypy/libris/releases/latest)
+[![Ver Releases](https://img.shields.io/badge/GitHub-Releases-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Draggypy/libris/releases)
 [![Privacidad](https://img.shields.io/badge/Arquitectura-Local--First-2C2C2C?style=for-the-badge)](#privacidad-y-arquitectura-local-first)
 [![Seguridad](https://img.shields.io/badge/Seguridad-Verificable-3A3A3A?style=for-the-badge)](./SECURITY.md)
 
@@ -79,7 +79,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 
 ## Instalación en Android
 
-1. Descargá el último `.apk` oficial desde **[Releases](https://github.com/Draggypy/libris-habits/releases/latest)**.
+1. Descargá el último `.apk` oficial desde **[Releases](https://github.com/Draggypy/libris/releases/latest)**.
 2. Abrí el archivo en tu Android y habilitá *"Instalar apps desconocidas"* si el sistema lo solicita.
 
 > **Actualizaciones sin perder datos:** la app verifica nuevas versiones desde *Settings* y permite actualizar instalando directo encima, conservando intactos todos tus hábitos y notas. Cada lanzamiento incluye su archivo `SHA256SUMS.txt` y firma verificable (ver [`SECURITY.md`](./SECURITY.md)).
@@ -120,7 +120,7 @@ La mayoría de las apps de registro de hábitos te distraen con colores estriden
 ## Soporte y feedback
 
 ¿Encontraste un bug o tenés una sugerencia para mejorar Libris?  
-Abrí un **[Issue](https://github.com/Draggypy/libris-habits/issues)** indicando tu modelo de teléfono, versión de Android y los pasos para reproducirlo.
+Abrí un **[Issue](https://github.com/Draggypy/libris/issues)** indicando tu modelo de teléfono, versión de Android y los pasos para reproducirlo.
 
 ---
 

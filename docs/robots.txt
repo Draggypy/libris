@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://draggypy.github.io/libris-habits/sitemap.xml
+Sitemap: https://draggypy.github.io/libris/sitemap.xml
