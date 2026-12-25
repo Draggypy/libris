@@ -28,7 +28,7 @@ Antes de instalar, podés validar la integridad y autenticidad del instalador of
    ```
 2. **Verificar firma oficial de Libris (`apksigner`):**
    ```bash
-   apksigner verify --print-certs Libris-1.1.apk
+   apksigner verify --print-certs Libris-1.0.apk
    ```
    Huella oficial del certificado de firma (**SHA-256**):
    ```text
